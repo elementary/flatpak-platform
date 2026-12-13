@@ -26,7 +26,7 @@
         "org.freedesktop.Sdk.Extension"
     ],
     "add-extensions": {
-        "io.elementary.Sdk.Docs" : {
+        "io.elementary.Sdk.Docs": {
             "directory": "share/runtime/docs",
             "bundle": true,
             "autodelete": true,
@@ -161,8 +161,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/elementary/granite.git",
-                    "tag": "6.2.0",
-                    "commit": "4ab145c28bb3db6372fe519e8bd79c645edfcda3",
+                    "tag": "6.3.0",
+                    "commit": "2c403758cc8d030ee241f5f3beae14125a4a8eb5",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$",
@@ -183,8 +183,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/elementary/granite.git",
-                    "tag": "7.8.1",
-                    "commit": "4cd5188619e65f2f2410c9af834df903f6e4f85e",
+                    "tag": "7.9.0",
+                    "commit": "8dc2b718f4c8ee7aec87c69a66bc68c3faf820e2",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^([\\d.]+)$"
